@@ -19,7 +19,7 @@ project = "NegoLog"
 author = "Anıl Doğru, Mehmet Onur Keskin, Reyhan Aydoğan"
 copyright = "2024-2026, Anıl Doğru, Mehmet Onur Keskin & Reyhan Aydoğan"
 version = "2.0"
-release = "2.0.0"
+release = "2.0.1"
 
 # -- General configuration ---------------------------------------------------
 
