@@ -1,0 +1,2 @@
+# Keep LF endings so the build is identical on every platform.
+* text=auto eol=lf
